@@ -15,7 +15,8 @@ Research Interests
 
 My research focuses on advancing Decision Intelligence within complex, data-driven sequential decision-making environments. 
 Specifically, I am interested in empowering agents with out-of-distribution generalization and robust exploration capabilities that surpass the limitations of offline datasets. 
-Methodologically, I leverage Large Language Models (LLMs), Offline Reinforcement Learning, and Generative Models to solve challenging, real-world problems, with a particular focus on auto-bidding in non-stationary auctions.
+Methodologically, I leverage Large Language Models (LLMs), Offline Reinforcement Learning, and Generative Models to solve challenging, real-world problems, with a particular focus on auto-bidding in large-scale auctions.
+Currently, I’m passionate about pushing the limits of LLM reasoning and agentic decision-making through reinforcement learning, as well as uncovering the mechanisms underlying these capabilities
 
 Contact
 ======
