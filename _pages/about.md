@@ -10,13 +10,24 @@ redirect_from:
 I am a second-year Ph.D. student at the Center on Frontiers of Computing Studies (CFCS), School of Computer Science, Peking University, advised by Prof. Xiaotie Deng.
 I received my bachelor's degree from the School of Mathematical Sciences at Beihang University, where I was advised by Prof. Xiao Zhang.
 
+Publications
+======
+
+<ul>
+{% assign homepage_papers = site.publications | sort: 'date' | reverse %}
+{% for paper in homepage_papers %}
+  {% assign paper_url = paper.url | relative_url %}
+  {% if paper.paperurl and paper.paperurl != empty %}
+    {% assign paper_url = paper.paperurl %}
+  {% endif %}
+  <li><strong>{{ paper.venue | escape }}</strong> · <a href="{{ paper_url | escape }}">{{ paper.title | escape }}</a></li>
+{% endfor %}
+</ul>
+
 Research Interests
 ======
 
-My research focuses on advancing Decision Intelligence within complex, data-driven sequential decision-making environments. 
-Specifically, I am interested in empowering agents with out-of-distribution generalization and robust exploration capabilities that surpass the limitations of offline datasets. 
-Methodologically, I leverage Large Language Models (LLMs), Offline Reinforcement Learning, and Generative Models to solve challenging, real-world problems, with a particular focus on auto-bidding in large-scale auctions.
-Currently, I’m passionate about pushing the limits of LLM reasoning and agentic decision-making through reinforcement learning, as well as uncovering the mechanisms underlying these capabilities
+My research interests span offline reinforcement learning, generative models, and large language models for sequential decision-making, with auto-bidding in large-scale auctions as a motivating application. Specifically, I'm interested in out-of-distribution generalization and robust, sample-efficient exploration that enable agents to improve beyond the limitations of offline datasets. Currently, I'm passionate about pushing the limits of LLM reasoning and agentic decision-making through reinforcement learning, as well as uncovering the mechanisms underlying these capabilities.
 
 Contact
 ======
